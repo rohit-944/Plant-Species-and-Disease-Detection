@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset (9,469 images; download from https://data.mendeley.com/datasets/bsr2vzhrzr/2)
+Datasets/
+datasets/
+
+# Training artifacts that are not needed to run the app
+Model/history.png
+logs/
+
+# Streamlit / editors / OS
+.streamlit/secrets.toml
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
